@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fanpit Spaces - Space Booking Platform
 
 A production-ready space booking platform built with Next.js 15, featuring role-based access control, Razorpay payments, and real-time booking management.
@@ -216,3 +217,6 @@ This project is private and confidential. © 2025 Fanpit Technologies Private Li
 For technical support or questions:
 - Email: tech@fanpit.live
 - Website: www.fanpit.live
+=======
+# Fanpit
+>>>>>>> 799afec5a872a24897e9765a15541a1b81bb5acd
